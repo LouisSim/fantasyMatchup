@@ -3,10 +3,10 @@
   "week": 16,
   "teams": [
     {
-      "name": "Team One",
+      "name": "Motor City Cats",
       "lineup": [
-        ["QB", "Cam Ward"], ["RB", "Kenneth Walker III"], ["RB", "Ashton Jeanty"], ["WR", "Tee Higgins"], ["WR", "CeeDee Lamb"],
-        ["TE", "TJ Hockenson"], ["FLEX", "Parker Washington"], ["K", ""], ["DEF", "Detroit Lions"]
+        ["QB", "Joe Burrow"], ["RB", "Tony Pollard"], ["RB", "Christian McCaffrey"], ["WR", "DJ Moore"], ["WR", "Ja'Marr Chase"],
+        ["TE", "Trey McBride"], ["FLEX", "Jonah Coleman"], ["K", "Jake Bates"], ["DEF", "Buccaneers"]
       ]
     },
     {
