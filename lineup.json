@@ -12,8 +12,8 @@
     {
       "name": "Team Two",
       "lineup": [
-        ["QB", "Patrick Mahomes"], ["RB", ""], ["RB", ""], ["WR", ""], ["WR", ""],
-        ["TE", ""], ["FLEX", ""], ["K", ""], ["DEF", "Philadelphia Eagles"]
+        ["QB", " "], ["RB", ""], ["RB", ""], ["WR", ""], ["WR", ""],
+        ["TE", ""], ["FLEX", ""], ["K", ""], ["DEF", ""]
       ]
     }
   ]
