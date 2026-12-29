@@ -1,0 +1,20 @@
+{
+  "season": 2026,
+  "week": 16,
+  "teams": [
+    {
+      "name": "Team One",
+      "lineup": [
+        ["QB", "Cam Ward"], ["RB", "Kenneth Walker III"], ["RB", "Ashton Jeanty"], ["WR", "Tee Higgins"], ["WR", "CeeDee Lamb"],
+        ["TE", "TJ Hockenson"], ["FLEX", "Parker Washington"], ["K", ""], ["DEF", "Detroit Lions"]
+      ]
+    },
+    {
+      "name": "Team Two",
+      "lineup": [
+        ["QB", "Patrick Mahomes"], ["RB", ""], ["RB", ""], ["WR", ""], ["WR", ""],
+        ["TE", ""], ["FLEX", ""], ["K", ""], ["DEF", "Philadelphia Eagles"]
+      ]
+    }
+  ]
+}
