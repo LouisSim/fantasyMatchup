@@ -1,19 +1,19 @@
 {
   "season": 2026,
-  "week": 16,
+  "week": 17,
   "teams": [
     {
-      "name": "Motor City Cats",
+      "name": "Jim",
       "lineup": [
         ["QB", "Joe Burrow"], ["RB", "Tony Pollard"], ["RB", "Christian McCaffrey"], ["WR", "DJ Moore"], ["WR", "Ja'Marr Chase"],
-        ["TE", "Trey McBride"], ["FLEX", "Jonah Coleman"], ["K", "Jake Bates"], ["DEF", "Tampa Bay Buccaneers"]
+        ["TE", "Isaiah Likely"], ["FLEX", "Jonah Coleman"], ["K", "Jake Bates"], ["DEF", "Pittsburg Steelers"]
       ]
     },
     {
-      "name": "Team Two",
+      "name": "Rob",
       "lineup": [
-        ["QB", " "], ["RB", ""], ["RB", ""], ["WR", ""], ["WR", ""],
-        ["TE", ""], ["FLEX", ""], ["K", ""], ["DEF", ""]
+        ["QB", "Brock Purdy"], ["RB", "Kenneth Walker III"], ["RB", "Christian McCaffrey"], ["WR", "Matthew Golden"], ["WR", "Justin Jefferson"],
+        ["TE", "T.J. Hockenson"], ["FLEX", "Ashton Jeanty"], ["K", "Matt Gay"], ["DEF", "Las Vegas Raiders"]
       ]
     }
   ]
