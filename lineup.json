@@ -5,14 +5,14 @@
     {
       "name": "Jim",
       "lineup": [
-        ["QB", "Joe Burrow"], ["RB", "Tony Pollard"], ["RB", "Christian McCaffrey"], ["WR", "DJ Moore"], ["WR", "Ja'Marr Chase"],
+        ["QB", "Joe Burrow"], ["RB", "Tony Pollard"], ["RB", "Kaelon Black"], ["WR", "DJ Moore"], ["WR", "Ja'Marr Chase"],
         ["TE", "Isaiah Likely"], ["FLEX", "Jonah Coleman"], ["K", "Jake Bates"], ["DEF", "Pittsburgh Steelers"]
       ]
     },
     {
       "name": "Rob",
       "lineup": [
-        ["QB", "Brock Purdy"], ["RB", "Kenneth Walker III"], ["RB", "Christian McCaffrey"], ["WR", "Matthew Golden"], ["WR", "Justin Jefferson"],
+        ["QB", "Brock Purdy"], ["RB", "Kenneth Walker III"], ["RB", "Tony Pollard"], ["WR", "Matthew Golden"], ["WR", "Justin Jefferson"],
         ["TE", "T.J. Hockenson"], ["FLEX", "Ashton Jeanty"], ["K", "Matt Gay"], ["DEF", "Las Vegas Raiders"]
       ]
     }
